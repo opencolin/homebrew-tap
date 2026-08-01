@@ -4,7 +4,7 @@ class Moltypass < Formula
   desc "Local vault for AI provider keys — CLI + MCP server"
   homepage "https://moltypass.app"
   url "https://github.com/opencolin/moltypass/archive/refs/tags/v2.5.0-alpha.tar.gz"
-  sha256 "556172dcdc3e742d76d0ee9e130eb639bceed90a0255804dcd2677f78b9a09a9"
+  sha256 "402dacd7c044e316720d9d90331a6bd98639db465a245c40a59ba36a7b46878a"
   license "MIT"
   version "2.5.0-alpha"
 
