@@ -1,0 +1,21 @@
+README.md
+  s_02f6a9edeb1f89::t_3ab6efc3ede947 1-29
+Formula/moltypass.rb
+  s_02f6a9edeb1f89::t_44f6b4f11eabaa 1-49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.18",
+  "base_commit_sha": "ca668bc8dfe53c67b5e7b60ac03ef73a7370bfce",
+  "prompts": {},
+  "sessions": {
+    "s_02f6a9edeb1f89": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a7569849-bc62-4bcb-9f46-5789eec43850",
+        "model": "claude-opus-4-7"
+      },
+      "human_author": "opencolin <collin@dabl.club>"
+    }
+  }
+}
